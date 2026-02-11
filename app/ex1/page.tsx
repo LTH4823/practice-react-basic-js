@@ -1,6 +1,10 @@
 //NextJS 사용 방식 -> Client Component 선언
 'use client';
 
+import SampleComponent from "@/components/ex1/sampleComponent";
+import ArrComponent from "@/components/ex1/arrComponent";
+
+
 //화면 노출을 위한 함수 선언
 export default function Ex1Page() {
 
@@ -12,6 +16,8 @@ export default function Ex1Page() {
   return (
     <>
       <div className="text-3xl bg-blue-300 border m-2 p-2 text-white" >{message}</div>
+      <SampleComponent></SampleComponent>
+      <ArrComponent></ArrComponent>
     </>
   );
 }
