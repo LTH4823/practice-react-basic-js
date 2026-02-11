@@ -1,9 +1,17 @@
+//NextJS 사용 방식 -> Client Component 선언
 'use client';
 
+//화면 노출을 위한 함수 선언
 export default function Ex1Page() {
+
+  //변수 선언
+  const message = "Hello World" 
+
+  //JSX 문법 형식 반환 값
+  //tailwind css className에 사용
   return (
-    <div>
-      <h1>Hello World</h1>
-    </div>
+    <>
+      <div className="text-3xl bg-blue-300 border m-2 p-2 text-white" >{message}</div>
+    </>
   );
 }
